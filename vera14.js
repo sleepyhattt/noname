@@ -1,6 +1,6 @@
 const IMAGE_SRCS = [
 
-  "https://raw.githack.com/sleepyhattt/noname/2df87aeb77d58cd0d68f7aa9c1d1fcafe720691e/Spiderman.jpeg",
+  "https://raw.githack.com/sleepyhattt/noname/9d132b6dfb24b1079347aa5668412cd1fd69c394/Spiderman.jpg",
 
   "https://raw.githack.com/sleepyhattt/noname/c349f1338a6bc19aa0f9906e7224e01fe1016f90/wayne.jpeg",
 
